@@ -1,19 +1,13 @@
-# Skill2Sale
+> Why do I have a folder named ".expo" in my project?
 
-**Skill2Sale** is a skill-development and income-generation platform designed to empower homemakers by helping them transform their talents into earning opportunities.
+The ".expo" folder is created when an Expo project is started using "expo start" command.
 
-The platform provides a space where users can explore learning resources, develop practical skills, showcase their creations or services, and connect their skills with potential income opportunities. It also includes a finance-tracking feature to help users monitor their earnings and manage their finances.
+> What do the files contain?
 
-### Key Features
-- **Learn:** Access learning resources across cooking, baking, crafts, and embroidery.
-- **Sell:** Showcase products and services to create income opportunities.
-- **Finance Tracker:** Track earnings and manage finances.
-- **User Profile:** Maintain personal information and manage individual activities.
+- "devices.json": contains information about devices that have recently opened this project. This is used to populate the "Development sessions" list in your development builds.
+- "settings.json": contains the server configuration that is used to serve the application manifest.
 
-### Objective
-To encourage skill development, financial independence, and entrepreneurship among homemakers.
+> Should I commit the ".expo" folder?
 
-### Social Impact
-The project aligns with:
-- **SDG 5:** Gender Equality
-- **SDG 8:** Decent Work and Economic Growth
+No, you should not share the ".expo" folder. It does not contain any information that is relevant for other developers working on the project, it is specific to your machine.
+Upon project creation, the ".expo" folder is already added to your ".gitignore" file.
