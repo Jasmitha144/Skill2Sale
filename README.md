@@ -1,4 +1,4 @@
-#Skill2Sale
+# Skill2Sale
 
 **Skill2Sale** is a skill-development and income-generation platform designed to empower homemakers by helping them transform their talents into earning opportunities.
 
